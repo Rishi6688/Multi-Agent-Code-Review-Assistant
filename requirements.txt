@@ -1,0 +1,7 @@
+streamlit>=1.32
+requests>=2.31
+python-dotenv>=1.0
+pylint>=3.0
+bandit>=1.7
+pytest>=7.4
+fpdf2>=2.7
